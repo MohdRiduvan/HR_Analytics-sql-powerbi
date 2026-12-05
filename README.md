@@ -28,7 +28,7 @@ HR leadership wants to understand:
 ## Project structure
 ```
 hr-analytics-sql-powerbi/
-├── data/          raw CSV + cleaned CSV
+├── data/          cleaned CSV
 ├── sql/           cleaning and analysis scripts
 ├── dashboard/     Power BI file (.pbix)
 ├── screenshot/        query and dashboard screenshots
@@ -88,7 +88,7 @@ Built in Power BI with KPI cards (Total Employees, Active Employees, Avg Salary,
 4. Audit pay by gender within each department.
 
 ## How to run
-1. Download the dataset from Kaggle and import it into MySQL as `hr.employee`.
+1. Download the dataset from Kaggle and import it into MySQL as `hr.employee'
 2. Run `sql/01_data_cleaning_fixed.sql`.
 3. Run the analysis queries in `sql/` (and create the views).
 4. Export `employee_clean` to CSV, or connect Power BI to MySQL.
